@@ -720,15 +720,19 @@ section { position: relative; padding-block: 4.5rem; }
   </section>
 
   <!-- Functions -->
- <section id="events">
-    <div class="wrap">
-      <div class="head reveal">
-        <svg class="orn" aria-hidden="true"><use href="#ornament"/></svg>
-        <p class="script">Celebrations</p>
-        <h2>Wedding Functions</h2>
-        <p class="sub">A celebration of love, music, colours and blessings.</p>
-      </div>
-      <div class="events-stack">
+
+<section id="events">
+  <div class="wrap">
+    <div class="head reveal">
+      <svg class="orn" aria-hidden="true">
+        <use href="#ornament"/>
+      </svg>
+      <p class="script">Celebrations</p>
+      <h2>Wedding Functions</h2>
+      <p class="sub">A celebration of love, music, colours and blessings.</p>
+    </div>
+
+    <div class="events-stack">
       <div class="reveal">
         <article class="event">
           <div class="txt">
@@ -737,46 +741,133 @@ section { position: relative; padding-block: 4.5rem; }
             <div class="line"></div>
             <p class="when-pill">Friday · 10:36 AM · Subha Makara Lagnam</p>
           </div>
-          <svg class="mandap" id="mandapSvg" viewBox="0 0 320 250" role="img" aria-label="Illustration: the bride and groom seated in the mandapam at the sacred fire, pouring talambralu, while their parents shower akshintalu in blessing">
+
+          <svg class="mandap" id="mandapSvg"
+               viewBox="0 0 320 250"
+               role="img"
+               aria-label="Illustration: the bride and groom seated in the mandapam at the sacred fire, pouring talambralu, while their parents shower akshintalu in blessing">
+
             <defs>
-              <linearGradient id="pil" x1="0" x2="1"><stop offset="0" stop-color="#d9c29a"/><stop offset=".5" stop-color="#fff3d6"/><stop offset="1" stop-color="#c8ad80"/></linearGradient>
-              <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c9a6"/><stop offset="1" stop-color="#c79a74"/></linearGradient>
+              <linearGradient id="pil" x1="0" x2="1">
+                <stop offset="0" stop-color="#d9c29a"/>
+                <stop offset=".5" stop-color="#fff3d6"/>
+                <stop offset="1" stop-color="#c8ad80"/>
+              </linearGradient>
+
+              <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e9c9a6"/>
+                <stop offset="1" stop-color="#c79a74"/>
+              </linearGradient>
             </defs>
-            <path d="M0 150q40-14 80-4t70-8 80 6 90-6v112H0z" fill="#9db58a" opacity=".7"/>
-            <g fill="url(#pil)" stroke="#b3852a" stroke-width=".6" opacity=".85"><rect x="72" y="98" width="8" height="98"/><rect x="240" y="98" width="8" height="98"/></g>
-            <path d="M160 22l-4 10h8z" fill="#b3852a"/><circle cx="160" cy="34" r="4" fill="#b3852a"/>
-            <path d="M22 92Q160 4 298 92z" fill="url(#roof)" stroke="#b3852a" stroke-width="1.2"/>
-            <path d="M70 76q90-48 180 0" fill="none" stroke="#b3852a" stroke-width="1" stroke-dasharray="2 4"/>
-            <rect x="14" y="90" width="292" height="10" rx="2" fill="#d4b07a" stroke="#b3852a"/>
-            <g fill="none" stroke-linecap="round" stroke-width="5">
-              <path d="M32 102q42 26 84 0M116 102q44 28 88 0M204 102q42 26 84 0" stroke="#fffaf0" stroke-dasharray=".1 7"/>
-              <path d="M32 106q42 20 84 0M116 106q44 22 88 0M204 106q42 20 84 0" stroke="#f29a2e" stroke-dasharray=".1 6"/>
+
+            <path d="M0 150q40-14 80-4t70-8 80 6 90-6v112H0z"
+                  fill="#9db58a" opacity=".7"/>
+
+            <g fill="url(#pil)" stroke="#b3852a"
+               stroke-width=".6" opacity=".85">
+              <rect x="72" y="98" width="8" height="98"/>
+              <rect x="240" y="98" width="8" height="98"/>
             </g>
+
+            <path d="M160 22l-4 10h8z" fill="#b3852a"/>
+            <circle cx="160" cy="34" r="4" fill="#b3852a"/>
+
+            <path d="M22 92Q160 4 298 92z"
+                  fill="url(#roof)" stroke="#b3852a"
+                  stroke-width="1.2"/>
+
+            <path d="M70 76q90-48 180 0"
+                  fill="none" stroke="#b3852a"
+                  stroke-width="1" stroke-dasharray="2 4"/>
+
+            <rect x="14" y="90" width="292" height="10"
+                  rx="2" fill="#d4b07a" stroke="#b3852a"/>
+
+            <g fill="none" stroke-linecap="round" stroke-width="5">
+              <path d="M32 102q42 26 84 0M116 102q44 28 88 0M204 102q42 26 84 0"
+                    stroke="#fffaf0" stroke-dasharray=".1 7"/>
+              <path d="M32 106q42 20 84 0M116 106q44 22 88 0M204 106q42 20 84 0"
+                    stroke="#f29a2e" stroke-dasharray=".1 6"/>
+            </g>
+
             <g id="people"></g>
-            <g fill="url(#pil)" stroke="#b3852a" stroke-width=".8"><rect x="22" y="100" width="12" height="96"/><rect x="286" y="100" width="12" height="96"/></g>
-            <g fill="#e2546a"><circle cx="28" cy="128" r="3"/><circle cx="28" cy="140" r="3"/><circle cx="292" cy="128" r="3"/><circle cx="292" cy="140" r="3"/></g>
-            <rect x="14" y="216" width="292" height="10" rx="2" fill="#dcc59c" stroke="#b3852a"/>
-            <rect x="148" y="206" width="24" height="11" fill="#a5591f" stroke="#7a3d12" stroke-width=".8"/>
-            <path d="M148 209h24M154 206v11M166 206v11" stroke="#7a3d12" stroke-width=".6"/>
-            <g><path d="M160 180q11 13 6 24a6.5 6.5 0 0 1-12 0q-5-11 6-24z" fill="#ffb02e"/><path d="M160 191q5 6 2.5 10.5a3 3 0 0 1-5 0q-2.5-4.5 2.5-10.5z" fill="#fff1b0"/></g>
+
+            <g fill="url(#pil)" stroke="#b3852a" stroke-width=".8">
+              <rect x="22" y="100" width="12" height="96"/>
+              <rect x="286" y="100" width="12" height="96"/>
+            </g>
+
+            <g fill="#e2546a">
+              <circle cx="28" cy="128" r="3"/>
+              <circle cx="28" cy="140" r="3"/>
+              <circle cx="292" cy="128" r="3"/>
+              <circle cx="292" cy="140" r="3"/>
+            </g>
+
+            <rect x="14" y="216" width="292" height="10"
+                  rx="2" fill="#dcc59c" stroke="#b3852a"/>
+
+            <rect x="148" y="206" width="24" height="11"
+                  fill="#a5591f" stroke="#7a3d12"
+                  stroke-width=".8"/>
+
+            <path d="M148 209h24M154 206v11M166 206v11"
+                  stroke="#7a3d12" stroke-width=".6"/>
+
+            <g>
+              <path d="M160 180q11 13 6 24a6.5 6.5 0 0 1-12 0q-5-11 6-24z"
+                    fill="#ffb02e"/>
+              <path d="M160 191q5 6 2.5 10.5a3 3 0 0 1-5 0q-2.5-4.5 2.5-10.5z"
+                    fill="#fff1b0"/>
+            </g>
+
             <g id="rice"></g>
-            <g fill="#4f7d3d"><path d="M0 250C10 200 30 170 48 160c-6 30-20 60-30 90z"/><path d="M320 250c-10-50-30-80-48-90 6 30 20 60 30 90z"/></g>
-            <g fill="#6b9a52"><path d="M10 250c4-40 18-66 32-78-2 26-12 52-20 78z"/><path d="M310 250c-4-40-18-66-32-78 2 26 12 52 20 78z"/></g>
+
+            <g fill="#4f7d3d">
+              <path d="M0 250C10 200 30 170 48 160c-6 30-20 60-30 90z"/>
+              <path d="M320 250c-10-50-30-80-48-90 6 30 20 60 30 90z"/>
+            </g>
+
+            <g fill="#6b9a52">
+              <path d="M10 250c4-40 18-66 32-78-2 26-12 52-20 78z"/>
+              <path d="M310 250c-4-40-18-66-32-78 2 26 12 52 20 78z"/>
+            </g>
           </svg>
         </article>
+
         <div class="event-foot">
           <p class="place">Chandra Reddy Gardens, Kompally</p>
           <p class="muh">Sai Nagar, Kompally, Secunderabad, Hyderabad 500100</p>
-          <p class="panch" lang="te">స్వస్తిశ్రీ పరాభవ నామ సంవత్సర మార్గశిర మాస శుక్రవారం ఉదయం 10.36 ని॥కు ఉత్తరాభాద్ర నక్షత్రయుక్త శుభ మకర లగ్న పుష్కరాంశము నందు</p>
+
+          <p class="panch" lang="te">
+            స్వస్తిశ్రీ పరాభవ నామ సంవత్సర మార్గశిర మాస శుక్రవారం ఉదయం 10.36 ని॥కు ఉత్తరాభాద్ర నక్షత్రయుక్త శుభ మకర లగ్న పుష్కరాంశము నందు
+          </p>
+
           <div class="foot-btns">
-            <a class="btn solid" id="dirBtn" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>Get Directions</a>
-            <a class="btn ghost" id="mapBtn" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>Open in Maps</a>
+            <a class="btn solid" id="dirBtn"
+               target="_blank" rel="noopener" href="#">
+              <svg viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>
+              </svg>
+              Get Directions
+            </a>
+
+            <a class="btn ghost" id="mapBtn"
+               target="_blank" rel="noopener" href="#">
+              <svg viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2">
+                <path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/>
+              </svg>
+              Open in Maps
+            </a>
           </div>
         </div>
       </div>
-      </div>
     </div>
+  </div>
   </section>
+
 
   <!-- Closing -->
   <section class="closing">
@@ -1202,68 +1293,81 @@ const WEDDING = {
     "With the blessings of Lord Ganesha and Lord Sri Venkateswara Swamy, we invite you to the wedding of Chi.La.Sow. K S Shivanjali & Chi. M. Prasad Babu .\n\nSubha Muhurtham: Friday, 18th December 2026, 10:36 AM at Chandra Reddy Gardens, Kompally, Hyderabad : " + WEDDING.shareUrl);
 
   /* ---------- reception card: details, stage, lights, crowd, fireworks ---------- */
+/* ---------- reception card: details, stage, lights, crowd, fireworks ---------- */
   (() => {
     const rc = WEDDING.reception || {};
-    if (rc.date) $("#recWhen").textContent = rc.date + (rc.time ? " · " + rc.time : "");
-    if (rc.venue) { $("#recVenue").textContent = rc.venue; $("#recSoon").textContent = "Reception & lunch" + (rc.address ? " · " + rc.address : ""); }
-    $("#recDirBtn").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(rc.directionsQuery || rc.address || rc.venue);
-    $("#recMapBtn").href = rc.mapsLink || ("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(rc.address || rc.venue));
+    if ($("#recWhen") && rc.date) $("#recWhen").textContent = rc.date + (rc.time ? " · " + rc.time : "");
+    if ($("#recVenue") && rc.venue) {
+      $("#recVenue").textContent = rc.venue;
+      if ($("#recSoon")) $("#recSoon").textContent = "Reception & lunch" + (rc.address ? " · " + rc.address : "");
+    }
+    if ($("#recDirBtn")) $("#recDirBtn").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(rc.directionsQuery || rc.address || rc.venue);
+    if ($("#recMapBtn")) $("#recMapBtn").href = rc.mapsLink || ("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(rc.address || rc.venue));
 
     const stars = $("#stars");
-    for (let i = 0; i < 40; i++) { const st = document.createElement("i"); st.style.left = rand(0, 100) + "%"; st.style.top = rand(0, 100) + "%"; st.style.animationDelay = -rand(0, 3) + "s"; st.style.opacity = rand(.4, 1); stars.appendChild(st); }
-
-    // fairy lights: two swags of twinkling bulbs
-    let lh = "", fl = "", sf = "", cr = "";
-    [[0, 40, 160, 70, 18], [160, 40, 320, 70, 18]].forEach(([x0, y0, x1, y1, sag]) => {
-      lh += `<path d="M${x0} ${y0}Q${(x0 + x1) / 2} ${y0 + sag * 2} ${x1} ${y1 - 30}" stroke="#3a2a40" stroke-width=".8" fill="none"/>`;
-      for (let t = .04; t < 1; t += .07) {
-        const cx = x0 + (x1 - x0) * t, cy = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (y0 + sag * 2) + t * t * (y1 - 30);
-        const col = ["#ffd36b", "#ff8fb1", "#fff4c9", "#8fd3ff"][Math.round(t * 14) % 4];
-        lh += `<circle class="bulb" cx="${cx.toFixed(1)}" cy="${(cy + 3).toFixed(1)}" r="2.6" fill="${col}" style="animation-delay:${(-rand(0, 1.6)).toFixed(2)}s;filter:drop-shadow(0 0 3px ${col})"/>`;
+    if (stars) {
+      for (let i = 0; i < 40; i++) {
+        const st = document.createElement("i");
+        st.style.left = rand(0, 100) + "%";
+        st.style.top = rand(0, 100) + "%";
+        st.style.animationDelay = -rand(0, 3) + "s";
+        st.style.opacity = rand(.4, 1);
+        stars.appendChild(st);
       }
-    });
-    $("#lights").innerHTML = lh;
-    // flowers along the arch
-    for (let a = Math.PI; a <= 2 * Math.PI + .001; a += Math.PI / 26) {
-      const x = 160 + Math.cos(a) * 86, y = 122 + Math.sin(a) * 86;
-      fl += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#fff6f0"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="#e2546a"/>`;
     }
-    for (let y = 126; y <= 198; y += 8) [74, 246].forEach(x => { fl += `<circle cx="${x}" cy="${y}" r="5" fill="#fff6f0"/><circle cx="${x}" cy="${y}" r="2.6" fill="${y % 16 ? "#f29a2e" : "#e2546a"}"/>`; });
-    $("#archFlowers").innerHTML = fl;
-    for (let x = 44; x <= 276; x += 9) sf += `<circle cx="${x}" cy="211" r="3.4" fill="${["#e2546a", "#fff6f0", "#f29a2e"][(x / 9 | 0) % 3]}"/>`;
-    $("#stageFlowers").innerHTML = sf;
 
-    // the couple: groom in a cream-gold sherwani, bride in a pink lehenga with a sheer dupatta
-    const gx = 146, bx = 176, fy = 198, GOLD = "#e0b24a", HAIR = "#1d120b";
-    $("#recCouple").innerHTML =
-        `<path d="M${gx - 4} ${fy - 22}h3v22h-3zM${gx + 1} ${fy - 22}h3v22h-3z" fill="#fbf3e2"/>`
-      + `<path d="M${gx - 10} ${fy - 58}Q${gx} ${fy - 61} ${gx + 10} ${fy - 58}L${gx + 12} ${fy - 20}H${gx - 12}Z" fill="#f1e2bf" stroke="${GOLD}" stroke-width="1"/>`
-      + `<path d="M${gx} ${fy - 58}V${fy - 20}" stroke="${GOLD}" stroke-width="1"/><g fill="${GOLD}"><circle cx="${gx}" cy="${fy - 50}" r=".9"/><circle cx="${gx}" cy="${fy - 43}" r=".9"/><circle cx="${gx}" cy="${fy - 36}" r=".9"/></g>`
-      + `<path d="M${gx - 9} ${fy - 58}L${gx - 2} ${fy - 30}H${gx + 2}L${gx - 5} ${fy - 58}Z" fill="#9c1d3a"/>`
-      + `<line x1="${gx - 10}" y1="${fy - 56}" x2="${gx - 13}" y2="${fy - 36}" stroke="#f1e2bf" stroke-width="4.4" stroke-linecap="round"/>`
-      + `<rect x="${gx - 2}" y="${fy - 64}" width="4" height="6" fill="#c68a5a"/><circle cx="${gx}" cy="${fy - 68}" r="6.5" fill="#c68a5a"/><path d="M${gx - 6.8} ${fy - 68}a6.8 6.8 0 0 1 13.6 0q-6.8-4.5-13.6 0z" fill="${HAIR}"/>`
-      + `<path d="M${bx - 9} ${fy - 56}Q${bx} ${fy - 59} ${bx + 9} ${fy - 56}L${bx + 9.5} ${fy - 44}H${bx - 9.5}Z" fill="${GOLD}"/>`
-      + `<path d="M${bx - 9.5} ${fy - 44}H${bx + 9.5}L${bx + 18} ${fy}H${bx - 18}Z" fill="#d23c6c"/>`
-      + `<path d="M${bx - 18} ${fy - 2}H${bx + 18}M${bx - 15} ${fy - 9}H${bx + 15}" stroke="${GOLD}" stroke-width="1.6"/>`
-      + `<line x1="${bx + 9}" y1="${fy - 54}" x2="${bx + 12}" y2="${fy - 36}" stroke="#cf9466" stroke-width="3.6" stroke-linecap="round"/>`
-      + `<rect x="${bx - 2}" y="${fy - 62}" width="4" height="6" fill="#cf9466"/><circle cx="${bx}" cy="${fy - 66}" r="6.5" fill="#cf9466"/><path d="M${bx - 6.8} ${fy - 66}a6.8 6.8 0 0 1 13.6 0q-6.8-4.5-13.6 0z" fill="${HAIR}"/>`
-      + `<path d="M${bx - 8} ${fy - 70}q8-9 16 0l6 46q-4 6-10 4l-6-40q-3-4-6 0l-4 20z" fill="#ffb3c8" opacity=".55"/>`
-      + `<circle cx="${bx}" cy="${fy - 68.5}" r=".9" fill="#c0392b"/>`
-      // joined hands in the middle
-      + `<path d="M${gx + 10} ${fy - 56}L${(gx + bx) / 2} ${fy - 40}L${bx - 9} ${fy - 54}" stroke="#c68a5a" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`
-      + `<path d="M${gx + 10} ${fy - 56}l5 8" stroke="#f1e2bf" stroke-width="4.6" stroke-linecap="round"/>`;
+    if ($("#lights") && $("#archFlowers") && $("#stageFlowers") && $("#recCouple") && $("#crowd")) {
+      let lh = "", fl = "", sf = "", cr = "";
+      [[0, 40, 160, 70, 18], [160, 40, 320, 70, 18]].forEach(([x0, y0, x1, y1, sag]) => {
+        lh += `<path d="M${x0} ${y0}Q${(x0 + x1) / 2} ${y0 + sag * 2} ${x1} ${y1 - 30}" stroke="#3a2a40" stroke-width=".8" fill="none"/>`;
+        for (let t = .04; t < 1; t += .07) {
+          const cx = x0 + (x1 - x0) * t, cy = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (y0 + sag * 2) + t * t * (y1 - 30);
+          const col = ["#ffd36b", "#ff8fb1", "#fff4c9", "#8fd3ff"][Math.round(t * 14) % 4];
+          lh += `<circle class="bulb" cx="${cx.toFixed(1)}" cy="${(cy + 3).toFixed(1)}" r="2.6" fill="${col}" style="animation-delay:${(-rand(0, 1.6)).toFixed(2)}s;filter:drop-shadow(0 0 3px ${col})"/>`;
+        }
+      });
+      $("#lights").innerHTML = lh;
 
-    // guests in the foreground, a few clapping
-    for (let i = 0; i < 9; i++) {
-      const x = 14 + i * 37 + rand(-4, 4), y = 226 + (i % 2) * 5, clap = i % 3 === 1;
-      cr += `<g><path d="M${x - 15} ${y + 18}q0-16 15-16t15 16v12h-30z" fill="#5a3a2c" opacity=".85"/><circle cx="${x}" cy="${y - 10}" r="8" fill="#5a3a2c" opacity=".85"/>`
-        + (clap ? `<path d="M${x - 10} ${y}l4-16M${x + 10} ${y}l-4-16" stroke="#5a3a2c" stroke-width="4" stroke-linecap="round"/>` : "") + `</g>`;
+      for (let a = Math.PI; a <= 2 * Math.PI + .001; a += Math.PI / 26) {
+        const x = 160 + Math.cos(a) * 86, y = 122 + Math.sin(a) * 86;
+        fl += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#fff6f0"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="#e2546a"/>`;
+      }
+      for (let y = 126; y <= 198; y += 8) [74, 246].forEach(x => { fl += `<circle cx="${x}" cy="${y}" r="5" fill="#fff6f0"/><circle cx="${x}" cy="${y}" r="2.6" fill="${y % 16 ? "#f29a2e" : "#e2546a"}"/>`; });
+      $("#archFlowers").innerHTML = fl;
+
+      for (let x = 44; x <= 276; x += 9) sf += `<circle cx="${x}" cy="211" r="3.4" fill="${["#e2546a", "#fff6f0", "#f29a2e"][(x / 9 | 0) % 3]}"/>`;
+      $("#stageFlowers").innerHTML = sf;
+
+      const gx = 146, bx = 176, fy = 198, GOLD = "#e0b24a", HAIR = "#1d120b";
+      $("#recCouple").innerHTML =
+          `<path d="M${gx - 4} ${fy - 22}h3v22h-3zM${gx + 1} ${fy - 22}h3v22h-3z" fill="#fbf3e2"/>`
+        + `<path d="M${gx - 10} ${fy - 58}Q${gx} ${fy - 61} ${gx + 10} ${fy - 58}L${gx + 12} ${fy - 20}H${gx - 12}Z" fill="#f1e2bf" stroke="${GOLD}" stroke-width="1"/>`
+        + `<path d="M${gx} ${fy - 58}V${fy - 20}" stroke="${GOLD}" stroke-width="1"/><g fill="${GOLD}"><circle cx="${gx}" cy="${fy - 50}" r=".9"/><circle cx="${gx}" cy="${fy - 43}" r=".9"/><circle cx="${gx}" cy="${fy - 36}" r=".9"/></g>`
+        + `<path d="M${gx - 9} ${fy - 58}L${gx - 2} ${fy - 30}H${gx + 2}L${gx - 5} ${fy - 58}Z" fill="#9c1d3a"/>`
+        + `<line x1="${gx - 10}" y1="${fy - 56}" x2="${gx - 13}" y2="${fy - 36}" stroke="#f1e2bf" stroke-width="4.4" stroke-linecap="round"/>`
+        + `<rect x="${gx - 2}" y="${fy - 64}" width="4" height="6" fill="#c68a5a"/><circle cx="${gx}" cy="${fy - 68}" r="6.5" fill="#c68a5a"/><path d="M${gx - 6.8} ${fy - 68}a6.8 6.8 0 0 1 13.6 0q-6.8-4.5-13.6 0z" fill="${HAIR}"/>`
+        + `<path d="M${bx - 9} ${fy - 56}Q${bx} ${fy - 59} ${bx + 9} ${fy - 56}L${bx + 9.5} ${fy - 44}H${bx - 9.5}Z" fill="${GOLD}"/>`
+        + `<path d="M${bx - 9.5} ${fy - 44}H${bx + 9.5}L${bx + 18} ${fy}H${bx - 18}Z" fill="#d23c6c"/>`
+        + `<path d="M${bx - 18} ${fy - 2}H${bx + 18}M${bx - 15} ${fy - 9}H${bx + 15}" stroke="${GOLD}" stroke-width="1.6"/>`
+        + `<line x1="${bx + 9}" y1="${fy - 54}" x2="${bx + 12}" y2="${fy - 36}" stroke="#cf9466" stroke-width="3.6" stroke-linecap="round"/>`
+        + `<rect x="${bx - 2}" y="${fy - 62}" width="4" height="6" fill="#cf9466"/><circle cx="${bx}" cy="${fy - 66}" r="6.5" fill="#cf9466"/><path d="M${bx - 6.8} ${fy - 66}a6.8 6.8 0 0 1 13.6 0q-6.8-4.5-13.6 0z" fill="${HAIR}"/>`
+        + `<path d="M${bx - 8} ${fy - 70}q8-9 16 0l6 46q-4 6-10 4l-6-40q-3-4-6 0l-4 20z" fill="#ffb3c8" opacity=".55"/>`
+        + `<circle cx="${bx}" cy="${fy - 68.5}" r=".9" fill="#c0392b"/>`
+        + `<path d="M${gx + 10} ${fy - 56}L${(gx + bx) / 2} ${fy - 40}L${bx - 9} ${fy - 54}" stroke="#c68a5a" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<path d="M${gx + 10} ${fy - 56}l5 8" stroke="#f1e2bf" stroke-width="4.6" stroke-linecap="round"/>`;
+
+      for (let i = 0; i < 9; i++) {
+        const x = 14 + i * 37 + rand(-4, 4), y = 226 + (i % 2) * 5, clap = i % 3 === 1;
+        cr += `<g><path d="M${x - 15} ${y + 18}q0-16 15-16t15 16v12h-30z" fill="#5a3a2c" opacity=".85"/><circle cx="${x}" cy="${y - 10}" r="8" fill="#5a3a2c" opacity=".85"/>`
+          + (clap ? `<path d="M${x - 10} ${y}l4-16M${x + 10} ${y}l-4-16" stroke="#5a3a2c" stroke-width="4" stroke-linecap="round"/>` : "") + `</g>`;
+      }
+      $("#crowd").innerHTML = cr;
     }
-    $("#crowd").innerHTML = cr;
 
-    if (reduce) return;
-    // fireworks in the night sky, only while the card is on screen
-    const cv = $("#fireworks"), cx = cv.getContext("2d"), parts = [];
+    const cv = $("#fireworks"), recCard = $("#receptionCard");
+    if (reduce || !cv || !recCard) return;
+
+    const cx = cv.getContext("2d"), parts = [];
     let W = 0, H = 0, run = false, nextBurst = 0;
     const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); };
     const cols = ["#e2546a", "#f29a2e", "#b3852a", "#7d1626", "#2f8f5a", "#ffd34d"];
@@ -1287,10 +1391,10 @@ const WEDDING = {
     }
     const go = on => { if (on && !run) { run = true; size(); requestAnimationFrame(tick); } else if (!on) run = false; };
     addEventListener("resize", () => { if (run) size(); });
-    if ("IntersectionObserver" in window) new IntersectionObserver(es => go(es[0].isIntersecting), { threshold: .15 }).observe($("#receptionCard"));
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => go(es[0].isIntersecting), { threshold: .15 }).observe(recCard);
     else go(true);
   })();
-
+  
   /* ---------- countdown ---------- */
   const target = new Date(WEDDING.start).getTime();
   const cells = Object.fromEntries([...document.querySelectorAll("#count b")].map(b => [b.dataset.u, b]));
